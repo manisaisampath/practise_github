@@ -1,2 +1,1 @@
-print("hi")
-print("hello")
+print("Learning Git revert on a new branch")
